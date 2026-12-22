@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-socialtags-desc": "سوشل ہستیاں وچ ٹیگنگ سہولت رلیندی ہے",
+	"bs-socialtags-tagstext": "لنک تھئے {{plural:$1|صفحہ|صفحے}} ($1)",
+	"bs-socialtags-var-tags": "لنک تھئے صفحے",
+	"socialtags": "لنک تھئے صفحے",
+	"bs-socialtags-special-heading": "لنک تھئے صفحے",
+	"apihelp-bs-socialtags-tasks-summary": "ہستیاں دے لنک تھئے صفحے سودھݨ کیتے کم ݙیندی ہے",
+	"action-social-tagging": "لنک تھئے صفحے سودھو",
+	"right-social-tagging": "جڑے ہوئے صفحاں دی ترمیم کرو",
+	"bs-socialtags-special-invalid-title": "ݙتا ڳیا پیرامیٹر \"$1\" درست صفحہ کائنی"
+}
